@@ -1,13 +1,13 @@
 import React from 'react';
-import popoutFlat from "./images/popout-flat.png"
-import pdfIcon from "./images/pdf.png"
-import documentIcon from "./images/document.png"
+import popoutFlat from "./images/tabler/external-link-1e88e5.svg"
+import pdfIcon from "./images/tabler/file-type-pdf-d32f2f.svg"
+import documentIcon from "./images/tabler/file-text-424242.svg"
 import coverIcon from "./images/lp-cover.jpg"
-import audibookIcon from "./images/audiobook.png"
+import audibookIcon from "./images/tabler/headphones-1565c0.svg"
 import lpfoundIcon from "./images/lp-found-fox.png"
-import tintenfassIcon from "./images/tinten.png"
-import pinnedIcon from "./images/pinned.png"
-import unpinnedIcon from "./images/unpinned.png"
+import tintenfassIcon from "./images/inkwell.svg"
+import pinnedIcon from "./images/tabler/pin-filled.svg"
+import unpinnedIcon from "./images/tabler/pin.svg"
 
 import {
     Button,

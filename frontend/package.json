@@ -3,6 +3,7 @@
   "homepage": "https://lepetitprince.international",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "@material-ui/core": "^4.12.4",
