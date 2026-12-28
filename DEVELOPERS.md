@@ -13,7 +13,7 @@ Languages are maintained in the moocho/languages trove.
 
 ## Deploying
 
-The site is served by GitHub Pages from the `gh-pages` branch of the public repo, `carlschuyler/polyglit`. Deploy from your local machine (from the `frontend/` directory); it builds the site and pushes it to that branch:
+The site is served by GitHub Pages from the `gh-pages` branch of `cschuyle/polyglit`, which has the custom domain. Deploy from your local machine (from the `frontend/` directory); it builds the site and pushes it to that branch:
 
 ```
 npm run deploy
@@ -29,7 +29,7 @@ Plain `npm run build` uses `.env.production` (if present) and your shell environ
 
 ### Custom Domain and Github Pages configuration
 
-Plain old domain is https://carlschuyler.github.io/polyglit
+Plain old domain is https://cschuyle.github.io/polyglit
 
 Custom domain is https://lepetitprince.international
 
