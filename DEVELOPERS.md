@@ -129,6 +129,12 @@ Controls whether trove-selector tabs appear in the header. Defaults to `false`.
 - Must be `true` for the tabs to render.
 - Also requires `REACT_APP_TROVE_DATA` to contain more than one entry — both conditions must be met.
 
+### `REACT_APP_TROVE_BASE_URL`
+
+Where trove JSON is read from: `<base>/<trove id>.json`. Set in `frontend/.env`, which every mode
+reads; override it in the shell or in `frontend/.env.deploy`. Not used with
+`REACT_APP_USE_FIXTURES_FLAG`.
+
 ### `REACT_APP_IMAGE_CACHE_BUSTER`
 
 Manual cache-buster for S3 **images** (cover thumbnails and large images).

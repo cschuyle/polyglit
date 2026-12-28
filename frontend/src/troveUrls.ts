@@ -1,6 +1,7 @@
 import {fixturesEnabled} from './featureFlags';
 
-const S3_PUBLIC_BASE = 'https://moocho-test.s3-us-west-2.amazonaws.com/public';
+// Where trove JSON lives (REACT_APP_TROVE_BASE_URL, set in frontend/.env): <base>/<trove id>.json.
+const TROVE_BASE_URL = (import.meta.env.REACT_APP_TROVE_BASE_URL ?? '').trim().replace(/\/+$/, '');
 // Trove JSON is always busted on every page load so data changes show up immediately.
 const S3_CACHE_BUSTER = Date.now();
 // Images are busted only when this is set manually; bump it when publishing new S3 images.
@@ -21,7 +22,10 @@ export function bustImageUrl(url: string | undefined | null): string {
 /** Trove JSON URL: S3 in production, `/fixtures/public/...` when REACT_APP_USE_FIXTURES_FLAG is used with `npm start`. */
 export function trovePublicJson(filename: string): string {
   if (!fixturesEnabled()) {
-    const s3Url = `${S3_PUBLIC_BASE}/${filename}?${S3_CACHE_BUSTER}`;
+    if (!TROVE_BASE_URL) {
+      console.error('[polyglit] REACT_APP_TROVE_BASE_URL is not set. No troves will load.');
+    }
+    const s3Url = `${TROVE_BASE_URL}/${filename}?${S3_CACHE_BUSTER}`;
     console.log('Using S3 URL: %s', s3Url);
     return s3Url;
   }
