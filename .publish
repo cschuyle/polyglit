@@ -3,3 +3,4 @@ remote git@github.com:carlschuyler/polyglit.git
 exclude AGENTS.md
 exclude CLAUDE.md
 exclude ROADMAP.md
+homepage https://carlschuyler.com
